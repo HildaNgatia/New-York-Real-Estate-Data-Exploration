@@ -23,5 +23,33 @@ Visualizing each of these plots showed me that many of these variables will be a
 ``` r
 library(data.table)
 library(tidyverse)
+library(lubridate)
+library(magrittr)
+library(formattable)
+library(knitr)
+library(modelr)
+library(plotly)
+library(readxl)
+```
+# DATA PREPARATION
+This section contains the logic and the steps performed in bringing the data to a form suitable for statistical analysis. The first step is to import the data.
+
+## Data Import
+My data is seperated by boroughs however we can combine the data as follows.
+I used read_excel because it tends to perform some degree of cleaning the data during importation. We skip the first 4 rows because they contain description of the data.
+
+``` r
+brooklyn <- read_excel("C:/Users/Folio 9480/Downloads/rollingsales_brooklyn.xls", skip = 4)
+bronx <- read_excel("C:/Users/Folio 9480/Downloads/rollingsales_bronx.xls", skip = 4)
+manhattan <- read_excel("C:/Users/Folio 9480/Downloads/rollingsales_manhattan.xls", skip = 4)
+queens <- read_excel("C:/Users/Folio 9480/Downloads/rollingsales_queens.xls", skip = 4)
+statenisland <- read_excel("C:/Users/Folio 9480/Downloads/rollingsales_statenisland.xls", skip = 4)
+```
+
+Combining data to one dataset is only possible if the datasets involves have similar columns which is the case in our datasets.
+
+``` r
+NYC_property_sales <- bind_rows(brooklyn, bronx, manhattan, queens, statenisland)
+class(NYC_property_sales)
 ```
 
