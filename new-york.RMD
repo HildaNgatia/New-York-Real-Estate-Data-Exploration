@@ -1,3 +1,25 @@
+# INTRODUCTION
+
+New York City is repeatedly named as among the most expensive cities in the world to buy real estate. The Dataset contains information of all the property sales in NYC from January 2020 to December 2020. With such a recent data set, I was able to analyze trends about NYC real estate market borough and neighbourhood-wise.
+
+## Analysis Methodology:
+My analysis of the NYC Real estate market is broken down into the following sections.
+
+## Exploratory Data Analysis
+Here, we take a look at variables such as Borough, Neighborhood, Age of the building/property, Size of property and type of building.
+The descriptive statistics section speaks about the distribution of each variable and makes necessary changes for the analysis.
+I’ve also tried to isolate any potential outliers for the variable that will need special attention.
+
+## Visualization of results
+The visualization section is split into a few broad categories for need of clarity. The tabs within the viz section explore one variable at a time with respect to the important numerical fields.
+1. Most In-Demand Borough - Where did New Yorkers buy their properties last year?
+2. Most In-Demand Neighborhood - Which neighborhood do New Yorkers prefer?
+3. The Hottest Buildings - What kind of properties do they buy?
+4. Property sizes in NYC/ Square footage - Does more money mean larger properties in NYC?
+5. Age of the buildings in NYC - Does more money mean newer properties in NYC?
+Visualizing each of these plots showed me that many of these variables will be an important predictor of Sales Price, forming the basis for a potential predictive modeling.
+
+# LOADING REQUIRED PACKAGES
 ``` r
 library(data.table)
 library(tidyverse)
